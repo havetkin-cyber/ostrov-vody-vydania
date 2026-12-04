@@ -1,20 +1,33 @@
 # Ostrov vody
 
-Pristaneš na malom ostrove uprostred mora. Zbieraj vodu z mlák, predávaj ju loďou a kupuj si lepšie nástroje – od plastovej fľaše až po kvantový zberač. Postav si silo, ktoré čerpá morskú vodu, staraj sa o benzín a filtre, prežívaj jar, leto, jeseň aj zimu (keď mláky zamrznú, pomôže sekera) a v noci sa vyspi v stane.
+Pristaneš na malom ostrove uprostred mora. Zbieraš vodu z mlák, predávaš ju loďou a postupne si buduješ celé vodné impérium – od plastovej fľaše až po kvantový zberač a obrovské silo na morskú vodu.
 
 ## Stiahnutie
 
 Najnovšia verzia: **[Releases → Latest](../../releases/latest)**
 
 - **OstrovVody.exe** – Windows 64-bit. Stiahni a spusti, nič sa neinštaluje.
-- **OstrovVody.apk** – Android (64-bit). Stiahni do mobilu a nainštaluj (povoliť inštaláciu z neznámych zdrojov).
+- **OstrovVody.apk** – Android 64-bit. Stiahni do mobilu a nainštaluj (povoliť inštaláciu z neznámych zdrojov).
 
 ## Aktualizácie
 
 Hra si pri spustení sama skontroluje, či je nová verzia. V hlavnom menu sa objaví tlačidlo **Aktualizovať** – na PC sa nová verzia stiahne a hra sa reštartuje, na Androide sa otvorí stiahnutie nového APK.
 
-## Jazyky
-
-Slovenčina, čeština, angličtina, nemčina.
+## Čo je v hre
+- **Ostrov uprostred mora** – mapa 10 × 10 km, mláky po celom ostrove, dážď ich znova napĺňa.
+- **10 nástrojov na zber vody** – PET fľaša, vedro, kanister, pumpa so sudom, čerpadlo, vysávač, sud na chrbte, zberný dron, hydro-lúč a kvantový zberač.
+- **Obchodník pri móle** – predaj vody loďou, nákup nástrojov, vozidiel, vylepšení, nádrží, benzínu a filtrov.
+- **Trh s vodou** – cena stúpa a klesá, sucho ju vyženie hore, dážď a prebytok dole. Sleduj graf a predávaj v správnej chvíli.
+- **Silo na 100 000 L** – stojí pri pobreží, odomkneš ho u obchodníka. Čerpadlo samo čerpá morskú vodu cez filter – treba dolievať benzín a meniť filtre.
+- **Štvorkolka s nádržou** – sama čerpá z mlák, rýchlo prevezie vodu k nádrži.
+- **Pomocné drony** – samy lietajú k mlákam a nosia vodu do nádrže.
+- **Ročné obdobia** – jar, leto (mláky vysychajú), jeseň (listy hnednú), zima (sneh, mláky zamrznú – ľad rozbiješ sekerou).
+- **Deň a noc** – tmavá noc s čelovkou, v stane sa vyspíš do rána.
+- **98 úspechov** v šiestich stupňoch (bronz až legenda) – za nabratú vodu, každý nástroj naplnený 1000-krát, lode, zárobok, rozbitý ľad, prežité zimy a oveľa viac. Každý úspech prinesie odmenu.
+- **Mapa** (M) celého mora aj ostrova – vidno, kde je ešte voda a čo už je vyzbierané.
+- **Návod pri novej hre**, nastavenia (citlivosť, zorné pole, hlasitosť, kvalita obrazu, celá obrazovka, V-Sync).
+- **Jazyky:** slovenčina, čeština, angličtina, nemčina.
+- **Hudba a zvuky** – vlny, dážď, vietor, motor, drony, ľad.
+- **Na mobile** dotykové ovládanie – joystick, tlačidlá, mapa dvoma prstami.
 
 Autori modelov, textúr a hudby (CC BY / CC0) sú uvedení v hre v menu **Titulky**.
