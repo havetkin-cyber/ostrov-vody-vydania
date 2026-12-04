@@ -14,6 +14,7 @@ Najnovšia verzia: **[Releases → Latest](../../releases/latest)**
 Hra si pri spustení sama skontroluje, či je nová verzia. V hlavnom menu sa objaví tlačidlo **Aktualizovať** – na PC sa nová verzia stiahne a hra sa reštartuje, na Androide sa otvorí stiahnutie nového APK.
 
 ## Čo je v hre
+- **Hra s priateľmi** – až 3 hráči na jednom ostrove. V menu „Hra s priateľmi“ otvoríš svoju hru alebo sa pripojíš cez IP. Spoločné peniaze, nádrže, vozidlá aj úspechy, spoločný spánok v stane. Doma po sieti funguje hneď, cez internet treba otvorený port 24690 UDP (hra sa ho skúsi otvoriť sama).
 - **Ostrov uprostred mora** – mapa 10 × 10 km, mláky po celom ostrove, dážď ich znova napĺňa.
 - **10 nástrojov na zber vody** – PET fľaša, vedro, kanister, pumpa so sudom, čerpadlo, vysávač, sud na chrbte, zberný dron, hydro-lúč a kvantový zberač.
 - **Obchodník pri móle** – predaj vody loďou, nákup nástrojov, vozidiel, vylepšení, nádrží, benzínu a filtrov.
@@ -27,7 +28,8 @@ Hra si pri spustení sama skontroluje, či je nová verzia. V hlavnom menu sa ob
 - **Mapa** (M) celého mora aj ostrova – vidno, kde je ešte voda a čo už je vyzbierané.
 - **Návod pri novej hre**, nastavenia (citlivosť, zorné pole, hlasitosť, kvalita obrazu, celá obrazovka, V-Sync).
 - **Jazyky:** slovenčina, čeština, angličtina, nemčina.
-- **Hudba a zvuky** – vlny, dážď, vietor, motor, drony, ľad.
+- **Hudba** – 10 pokojných chill skladieb, v decembri pomedzi ne aj vianočná hudba (čím bližšie k Vianociam, tým častejšie).
+- **Zvuky** – vlny, dážď, vietor, motor, drony, ľad.
 - **Na mobile** dotykové ovládanie – joystick, tlačidlá, mapa dvoma prstami.
 
 Autori modelov, textúr a hudby (CC BY / CC0) sú uvedení v hre v menu **Titulky**.
