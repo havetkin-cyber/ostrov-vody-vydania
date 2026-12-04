@@ -22,9 +22,11 @@ Hra si pri spustení sama skontroluje, či je nová verzia. V hlavnom menu sa ob
 - **Silo na 100 000 L** – stojí pri pobreží, odomkneš ho u obchodníka. Čerpadlo samo čerpá morskú vodu cez filter – treba dolievať benzín a meniť filtre.
 - **Štvorkolka s nádržou** – sama čerpá z mlák, rýchlo prevezie vodu k nádrži.
 - **Pomocné drony** – samy lietajú k mlákam a nosia vodu do nádrže.
+- **Zákazky** – hotely, nemocnica, pekáreň, pivovar či hasiči si objednávajú vodu do termínu. Lepšia cena a odmena pri splnení.
+- **Počasie** – búrky s bleskami (mláky sa plnia rýchlo, loď nevypláva), horúčavy bez dažďa (cena vody stúpa) a ranná hmla.
 - **Ročné obdobia** – jar, leto (mláky vysychajú), jeseň (listy hnednú), zima (sneh, mláky zamrznú – ľad rozbiješ sekerou).
 - **Deň a noc** – tmavá noc s čelovkou, v stane sa vyspíš do rána.
-- **98 úspechov** v šiestich stupňoch (bronz až legenda) – za nabratú vodu, každý nástroj naplnený 1000-krát, lode, zárobok, rozbitý ľad, prežité zimy a oveľa viac. Každý úspech prinesie odmenu.
+- **103 úspechov** v šiestich stupňoch (bronz až legenda) – za nabratú vodu, každý nástroj naplnený 1000-krát, lode, zárobok, rozbitý ľad, prežité zimy a oveľa viac. Každý úspech prinesie odmenu.
 - **Mapa** (M) celého mora aj ostrova – vidno, kde je ešte voda a čo už je vyzbierané.
 - **Návod pri novej hre**, nastavenia (citlivosť, zorné pole, hlasitosť, kvalita obrazu, celá obrazovka, V-Sync).
 - **Jazyky:** slovenčina, čeština, angličtina, nemčina.
