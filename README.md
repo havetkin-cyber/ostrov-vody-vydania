@@ -19,7 +19,9 @@ Hra si pri spustení sama skontroluje, či je nová verzia. V hlavnom menu sa ob
 - **10 nástrojov na zber vody** – PET fľaša, vedro, kanister, pumpa so sudom, čerpadlo, vysávač, sud na chrbte, zberný dron, hydro-lúč a kvantový zberač.
 - **Obchodník pri móle** – predaj vody loďou, nákup nástrojov, vozidiel, vylepšení, nádrží, benzínu a filtrov.
 - **Trh s vodou** – cena stúpa a klesá, sucho ju vyženie hore, dážď a prebytok dole. Sleduj graf a predávaj v správnej chvíli.
-- **Silo na 100 000 L** – stojí pri pobreží, odomkneš ho u obchodníka. Čerpadlo samo čerpá morskú vodu cez filter – treba dolievať benzín a meniť filtre.
+- **Silo na 100 000 L** – stojí pri pobreží, odomkneš ho u obchodníka. Čerpadlo samo čerpá morskú vodu cez filter – treba dolievať benzín a meniť filtre. Za 3 000 € pribudne druhá hadica (2× rýchlejšie čerpanie), za 45 000 € elektrický generátor so solárnymi panelmi (bez benzínu).
+- **Prepájanie nádrží** – hadicou spojíš nádrže, voda sa medzi nimi vyrovnáva a pretečie do ďalšej.
+- **Minihra napájania** – hadice aj káble zapojíš otáčaním dielov, kým nespojíš zdroj s cieľom.
 - **Štvorkolka s nádržou** – sama čerpá z mlák, rýchlo prevezie vodu k nádrži.
 - **Pomocné drony** – samy lietajú k mlákam a nosia vodu do nádrže.
 - **Zákazky** – hotely, nemocnica, pekáreň, pivovar či hasiči si objednávajú vodu do termínu. Lepšia cena a odmena pri splnení.
