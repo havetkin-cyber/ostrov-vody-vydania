@@ -64,7 +64,7 @@ Hra sa aktualizuje sama: pri spustení a potom každých 30 minút skontroluje, 
 - **Nastavenia → Hudba / rádio**: namiesto hudby v hre môžeš počúvať slovenské a české rádiá (PC aj mobil).
 
 ## Ranný súhrn o 6:00
-- Každý deň o 6:00 vyskočí tabuľka so zárobkom za včerajšok, nájmom za prenajaté ostrovy a čistým zárobkom.
+- Každý herný deň o 6:00 (čas v hre) vyskočí tabuľka so zárobkom za predchádzajúci herný deň, nájmom za prenajaté ostrovy a čistým zárobkom.
 
 ## Denný súhrn
 - **Mapa (M) → Denný súhrn**: koľko si zarobil **dnes od 00:00 do 23:59** (podľa hodín v počítači / mobile) a v posledných dňoch, plus súčet za 7 dní.
