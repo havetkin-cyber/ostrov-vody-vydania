@@ -11,7 +11,7 @@ Najnovšia verzia: **[Releases → Latest](../../releases/latest)**
 
 ## Aktualizácie
 
-Hra sa aktualizuje sama: pri spustení a potom každých 30 minút skontroluje, či je nová verzia, a hneď ju stiahne. Na PC hru uloží, nainštaluje novú verziu a sama sa znova spustí. Na Androide sa otvorí stiahnutie nového APK – inštaláciu stačí potvrdiť.
+Hra sa aktualizuje sama: pri spustení a potom každých 30 minút skontroluje, či je nová verzia, a hneď ju stiahne. Na PC hru uloží, nainštaluje novú verziu a sama sa znova spustí. Na Androide sa pri novej verzii samo otvorí stiahnutie APK – inštaláciu stačí potvrdiť (Android nedovolí hre nainštalovať sa úplne sama).
 
 ## Čo je v hre
 - **Hra s priateľmi** – až 3 hráči na jednom ostrove. V menu „Hra s priateľmi“ otvoríš svoju hru alebo sa pripojíš cez IP. Spoločné peniaze, nádrže, vozidlá aj úspechy, spoločný spánok v stane. Doma po sieti funguje hneď, cez internet treba otvorený port 24690 UDP (hra sa ho skúsi otvoriť sama).
@@ -57,6 +57,9 @@ Hra sa aktualizuje sama: pri spustení a potom každých 30 minút skontroluje, 
 - **Väčšie nosenie** u správcu: postupne až **5 vriec naraz**.
 - **Robotická ruka s pásom**: sama berie vrecia z kopy a pás ich vezie do spaľovne – peniaze idú samy.
 - **Väčšia loď s odpadom** u správcu: 10 stupňov, od 20 vriec až po **200 vriec (10× viac odpadu)** na jednu loď.
+
+## Rádiá
+- **Nastavenia → Hudba / rádio**: namiesto hudby v hre môžeš počúvať slovenské a české rádiá (PC aj mobil).
 
 ## Denný súhrn
 - **Mapa (M) → Denný súhrn**: koľko si zarobil **dnes od 00:00 do 23:59** (podľa hodín v počítači / mobile) a v posledných dňoch, plus súčet za 7 dní.
