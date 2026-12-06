@@ -11,7 +11,7 @@ Najnovšia verzia: **[Releases → Latest](../../releases/latest)**
 
 ## Aktualizácie
 
-Hra sa aktualizuje sama: pri spustení a potom každých 30 minút skontroluje, či je nová verzia, a hneď ju stiahne. Na PC hru uloží, nainštaluje novú verziu a sama sa znova spustí. Na Androide sa pri novej verzii samo otvorí stiahnutie APK – inštaláciu stačí potvrdiť (Android nedovolí hre nainštalovať sa úplne sama).
+Hra sa aktualizuje sama: pri spustení a potom každých 30 minút skontroluje, či je nová verzia, a hneď ju stiahne. Na PC hru uloží, nainštaluje novú verziu a sama sa znova spustí. Na Androide si hra novú verziu stiahne sama (priamo v hre, bez prehliadača, starý súbor sa prepíše) a otvorí inštalátor – inštaláciu stačí potvrdiť. Po aktualizácii sa stiahnutý súbor sám zmaže.
 
 ## Čo je v hre
 - **Hra s priateľmi** – až 3 hráči na jednom ostrove. V menu „Hra s priateľmi“ otvoríš svoju hru alebo sa pripojíš cez IP. Spoločné peniaze, nádrže, vozidlá aj úspechy, spoločný spánok v stane. Doma po sieti funguje hneď, cez internet treba otvorený port 24690 UDP (hra sa ho skúsi otvoriť sama).
