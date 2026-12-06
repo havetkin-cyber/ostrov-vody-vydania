@@ -57,6 +57,7 @@ Hra sa aktualizuje sama: pri spustení a potom každých 30 minút skontroluje, 
 - **E pri kope** = vezmeš vrecia, **E pri spaľovni** v strede ostrova = hodíš ich do pece. Za každé spálené vrece dostaneš peniaze.
 - **Väčšie nosenie** u správcu: postupne až **5 vriec naraz**.
 - **Robotická ruka s pásom**: sama berie vrecia z kopy a pás ich vezie do spaľovne – peniaze idú samy.
+- **Rýchlejšie podávanie vriec** u správcu: ruka aj pás až 6× rýchlejšie.
 - **Väčšia loď s odpadom** u správcu: 10 stupňov, od 20 vriec až po **200 vriec (10× viac odpadu)** na jednu loď.
 
 ## Rádiá
