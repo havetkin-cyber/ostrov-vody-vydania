@@ -11,7 +11,7 @@ Najnovšia verzia: **[Releases → Latest](../../releases/latest)**
 
 ## Aktualizácie
 
-Hra si pri spustení sama skontroluje, či je nová verzia. V hlavnom menu sa objaví tlačidlo **Aktualizovať** – na PC sa nová verzia stiahne a hra sa reštartuje, na Androide sa otvorí stiahnutie nového APK.
+Hra sa aktualizuje sama: pri spustení a potom každých 30 minút skontroluje, či je nová verzia, a hneď ju stiahne. Na PC hru uloží, nainštaluje novú verziu a sama sa znova spustí. Na Androide sa otvorí stiahnutie nového APK – inštaláciu stačí potvrdiť.
 
 ## Čo je v hre
 - **Hra s priateľmi** – až 3 hráči na jednom ostrove. V menu „Hra s priateľmi“ otvoríš svoju hru alebo sa pripojíš cez IP. Spoločné peniaze, nádrže, vozidlá aj úspechy, spoločný spánok v stane. Doma po sieti funguje hneď, cez internet treba otvorený port 24690 UDP (hra sa ho skúsi otvoriť sama).
@@ -53,7 +53,8 @@ Hra si pri spustení sama skontroluje, či je nová verzia. V hlavnom menu sa ob
 ### Smetisko
 - Tretí ostrov severne od štartovacieho, spojený drevným mostom. Prejsť sa dá hneď, spaľovňa sa odomkne u **správcu smetiska** pri móle.
 - Každých **5 minút** pripláva **loď s odpadom** a vyloží vrecia na **kopu pri móle**.
-- **E pri kope** = vezmeš vrece, **E pri spaľovni** v strede ostrova = hodíš ho do pece. Za každé spálené vrece dostaneš peniaze.
+- **E pri kope** = vezmeš vrecia, **E pri spaľovni** v strede ostrova = hodíš ich do pece. Za každé spálené vrece dostaneš peniaze.
+- **Väčšie nosenie** u správcu: postupne až **5 vriec naraz**.
 - **Robotická ruka s pásom**: sama berie vrecia z kopy a pás ich vezie do spaľovne – peniaze idú samy.
 - **Väčšia loď s odpadom** u správcu: 10 stupňov, od 20 vriec až po **200 vriec (10× viac odpadu)** na jednu loď.
 
