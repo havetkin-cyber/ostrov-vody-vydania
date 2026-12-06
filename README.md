@@ -53,6 +53,7 @@ Hra sa aktualizuje sama: pri spustení a potom každých 30 minút skontroluje, 
 ### Smetisko
 - Tretí ostrov severne od štartovacieho, spojený drevným mostom. Prejsť sa dá hneď, spaľovňa sa odomkne u **správcu smetiska** pri móle.
 - Každé **2 minúty** pripláva **loď s odpadom** a vyloží vrecia na **kopu pri móle**.
+- **Zákazky na Smetisku:** po prijatí zákazník hneď privezie ďalšie vrecia (napr. +120) – spáľ ich do termínu a dostaneš odmenu.
 - **E pri kope** = vezmeš vrecia, **E pri spaľovni** v strede ostrova = hodíš ich do pece. Za každé spálené vrece dostaneš peniaze.
 - **Väčšie nosenie** u správcu: postupne až **5 vriec naraz**.
 - **Robotická ruka s pásom**: sama berie vrecia z kopy a pás ich vezie do spaľovne – peniaze idú samy.
