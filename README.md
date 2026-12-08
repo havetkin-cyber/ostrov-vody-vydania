@@ -118,4 +118,6 @@ Hra sa aktualizuje sama: pri spustení a potom každých 30 minút skontroluje, 
 | U | úspechy |
 | Esc | pauza (uložiť, nastavenia, hlavné menu, koniec) |
 
+Na PC si klávesy aj tlačidlá myši môžeš zmeniť v **Nastavenia → Ovládanie – zmeniť klávesy…** (tlačidlo Predvolené ovládanie vráti pôvodné).
+
 Autori modelov, textúr a hudby (CC BY / CC0) sú uvedení v hre v menu **Titulky**.
