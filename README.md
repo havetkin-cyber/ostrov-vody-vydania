@@ -31,7 +31,7 @@ Hra sa aktualizuje sama: pri spustení a potom každých 30 minút skontroluje, 
 - **Stavba na PC (B)** – vlastná továreň: pásy, robotické ruky, elektrina, vlastné silá s potrubím a automatika farmy (pozri nižšie).
 - **Štatistiky (I)** – zárobok za posledných 7 herných dní podľa zdroja a stav automatiky.
 - **TikTok Live** – darčeky, lajky a sledovania od divákov spúšťajú akcie v hre (cez program TikFinity). Nastavíš v Nastaveniach.
-- **Úspechy** v šiestich stupňoch (bronz až legenda) – za nabratú vodu, každý nástroj naplnený 1000-krát, lode, zárobok, rozbitý ľad, prežité zimy, vajcia, spálený odpad a oveľa viac. Každý úspech prinesie odmenu.
+- **Úspechy** v šiestich stupňoch (bronz až legenda) – za nabratú vodu, každý nástroj naplnený 1000-krát, lode, zárobok, rozbitý ľad, prežité zimy, vajcia, spálený odpad a oveľa viac. Každý úspech prinesie odmenu. **Novinka vo verzii 2.3: +11 nových úspechov.**
 - **Mapa** (M) celého mora aj ostrova – vidno, kde je ešte voda a čo už je vyzbierané.
 - **Návod pri novej hre**, nastavenia (citlivosť, zorné pole, hlasitosť, kvalita obrazu, celá obrazovka, V-Sync).
 - **Jazyky:** slovenčina, čeština, angličtina, nemčina.
