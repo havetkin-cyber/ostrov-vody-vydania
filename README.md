@@ -14,7 +14,15 @@ Nainštalovaná hra si sama skontroluje novú verziu a stiahne ju na pozadí. Po
 
 ## Novinky
 
-### Kapibary (nová verzia)
+### Krajšia grafika (3.0.10)
+
+- 3D tráva okolo hráča – stebla sa vlnia vo vetre, farba podľa ročného obdobia, v zime zmizne pod snehom.
+- Západ a východ slnka so zlatým svetlom, mäkšie tiene, kontaktné tiene pri zemi.
+- Kvalitnejšie osvetlenie a odrazy, okrúhle okraje mlák, more bez opakujúceho sa vzoru zblízka.
+- Nastavenia → Obraz: **Ukazovateľ FPS**.
+- Kapibary: lepšie obchádzajú pletivo, ochočená kapibara spoľahlivo nosí vodu aj do vzdialenej nádrže.
+
+### Kapibary
 - **Nájazdy kapibár** – náhodne raz za 1,5 – 3 herné dni priplávajú z mora 1 až 20 kapibár a pijú vodu z tvojich nádrží. Pár hodín vopred ťa na to upozorní **červené varovanie**.
 - **Obchod → karta Ochrana:**
   - **Pletivo** (30 € / m) – kapibary cez neho neprejdú.
