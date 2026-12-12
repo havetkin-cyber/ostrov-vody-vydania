@@ -1,123 +1,70 @@
-# Ostrov vody
+# Thirst Isles (Ostrov vody)
 
-Pristaneš na malom ostrove uprostred mora. Zbieraš vodu z mlák, predávaš ju loďou a postupne si buduješ celé vodné impérium – od plastovej fľaše až po kvantový zberač, vlastné silá s morskými pumpami, kuraciu farmu a celú továreň s pásmi a robotickými rukami.
+Pristaneš na malom ostrove uprostred mora. Zbieraš vodu z mlák, predávaš ju loďou a postupne si buduješ celé vodné impérium – od plastovej fľaše až po vlastné silá, kuraciu farmu, smetisko a továreň s pásmi a robotickými rukami.
 
-## Stiahnutie
+## Stiahnutie (Windows)
 
 Najnovšia verzia: **[Releases → Latest](../../releases/latest)**
 
-- **OstrovVody.exe** – Windows 64-bit. Stiahni a spusti, nič sa neinštaluje.
-- **OstrovVody.apk** – Android 64-bit. Stiahni do mobilu a nainštaluj (povoliť inštaláciu z neznámych zdrojov).
+- **OstrovVody_Setup.exe** – inštalátor pre Windows 64-bit. Spusti ho, nainštaluje hru (bez administrátorských práv) a vytvorí ikonu **Thirst Isles** na ploche.
 
 ## Aktualizácie
 
-Hra sa aktualizuje sama: pri spustení a potom každých 30 minút skontroluje, či je nová verzia, a hneď ju stiahne. Na PC hru uloží, nainštaluje novú verziu a sama sa znova spustí. Na Androide si hra novú verziu stiahne sama (priamo v hre, bez prehliadača, starý súbor sa prepíše) a otvorí inštalátor – inštaláciu stačí potvrdiť. Po aktualizácii sa stiahnutý súbor sám zmaže.
+Nainštalovaná hra si sama skontroluje novú verziu a stiahne ju na pozadí. Po zatvorení hry sa nová verzia potichu nainštaluje, ikona na ploche aj uložené hry ostávajú.
+
+## Novinky
+
+### Kapibary (nová verzia)
+- **Nájazdy kapibár** – náhodne raz za 1,5 – 3 herné dni priplávajú z mora 1 až 20 kapibár a pijú vodu z tvojich nádrží. Pár hodín vopred ťa na to upozorní **červené varovanie**.
+- **Obchod → karta Ochrana:**
+  - **Pletivo** (30 € / m) – kapibary cez neho neprejdú.
+  - **Strážny dron** (200 €, najviac 4) – svetelným lúčom kapibary len odplaší, neublíži im.
+  - **Pasca** (1 500 €) – melón vnútri naláka kapibaru.
+  - **Krmítko** (800 €) – vložíš doň ovocie a mazlíčky sa z neho najedia samy.
+  - **Ovocie** – melóny, banány a jablká.
+- **Ochočenie** – kapibaru v pasci nakŕmiš trikrát ovocím a je tvoja. Dostane meno, ktoré si môžeš **premenovať na vlastné**.
+- **Mazlíček** – má 3 políčka jedla (každé na 1 herný deň), chodí za tebou, sadne si do mláky. **E** = pohladkať, **podržať E** = menu: zaniesť vodu do najbližšej nádrže, zbierať vodu z mlák, nakŕmiť, zostaň / poď.
+- **21 nových úspechov** za kapibary.
+
+### Predchádzajúce verzie
+- **Nový anglický názov Thirst Isles** (česky Ostrovy žízně, nemecky Inseln des Durstes).
+- **Vianoce** – stromček v Prístave, Santa na saniach 24. 12. s darčekom, sneženie s vločkami.
+- **Delfíny** okolo Prístavu, realistické more s vlnami, nové mláky s odrazmi a kruhmi od dažďa, voda viditeľná vo fľaši aj vedre v ruke.
+- **Mapa (M)**, **diár cien (J)**, **návod v 8 krokoch** (H = preskočiť).
+- **Trh** – voda 1 – 10 €, vajcia 0,50 – 15 €, cena sa drží celú hernú hodinu, grafy cien u obchodníka.
 
 ## Čo je v hre
-- **Hra s priateľmi** – až 3 hráči na jednom ostrove. V menu „Hra s priateľmi“ otvoríš svoju hru alebo sa pripojíš cez IP. Spoločné peniaze, nádrže, vozidlá aj úspechy, spoločný spánok v stane. Doma po sieti funguje hneď, cez internet treba otvorený port 24690 UDP (hra sa ho skúsi otvoriť sama).
-- **Ostrov uprostred mora** – mapa 10 × 10 km, mláky po celom ostrove, dážď ich znova napĺňa.
-- **10 nástrojov na zber vody** – PET fľaša, vedro, kanister, pumpa so sudom, čerpadlo, vysávač, sud na chrbte, zberný dron, hydro-lúč a kvantový zberač.
-- **Obchodník pri móle** – predaj vody loďou, nákup nástrojov, vozidiel, vylepšení, nádrží, benzínu a filtrov.
-- **Trh s vodou** – cena stúpa a klesá, sucho ju vyženie hore, dážď a prebytok dole. Sleduj graf a predávaj v správnej chvíli.
-- **Silo na 100 000 L** – stojí pri pobreží, odomkneš ho u obchodníka (dá sa zväčšiť). Čerpadlo samo čerpá morskú vodu cez filter – treba dolievať benzín a meniť filtre. Dá sa dokúpiť druhá hadica (2× rýchlejšie čerpanie) a elektrický generátor so solárnymi panelmi (bez benzínu) – po kúpe sa napoja hneď.
-- **Prepájanie nádrží** – hadicou spojíš nádrže, voda sa medzi nimi vyrovnáva a pretečie do ďalšej.
-- **Štvorkolka s nádržou** – sama čerpá z mlák, rýchlo prevezie vodu k nádrži.
-- **Vodný skúter** – jazda po mori medzi ostrovmi. Kúpiš ho u obchodníka (Vozidlá) a čaká na vode pri móle, na opačnej strane než loď. Na súš nevyjde, pri plytčine zastane.
-- **Pomocné drony** – samy lietajú k mlákam a nosia vodu do nádrže.
-- **Zákazky** – hotely, nemocnica, pekáreň, pivovar či hasiči si objednávajú vodu do termínu. Lepšia cena a odmena pri splnení. Každý ostrov má vlastné zákazky.
-- **Počasie** – búrky s bleskami (mláky sa plnia rýchlo, loď nevypláva), horúčavy bez dažďa (cena vody stúpa) a ranná hmla.
-- **Ročné obdobia** – jar, leto (mláky vysychajú), jeseň (listy hnednú), zima (sneh, mláky zamrznú – ľad rozbiješ sekerou).
-- **Deň a noc** – tmavá noc s čelovkou, v stane sa vyspíš do rána.
-- **Stavba na PC (B)** – vlastná továreň: pásy, robotické ruky, elektrina, vlastné silá s potrubím a automatika farmy (pozri nižšie).
-- **Štatistiky (I)** – zárobok za posledných 7 herných dní podľa zdroja a stav automatiky.
-- **TikTok Live** – darčeky, lajky a sledovania od divákov spúšťajú akcie v hre (cez program TikFinity). Nastavíš v Nastaveniach.
-- **Úspechy** v šiestich stupňoch (bronz až legenda) – za nabratú vodu, každý nástroj naplnený 1000-krát, lode, zárobok, rozbitý ľad, prežité zimy, vajcia, spálený odpad a oveľa viac. Každý úspech prinesie odmenu. **Novinka vo verzii 2.3: +11 nových úspechov.**
-- **Mapa** (M) celého mora aj ostrova – vidno, kde je ešte voda a čo už je vyzbierané.
-- **Návod pri novej hre**, nastavenia (citlivosť, zorné pole, hlasitosť, kvalita obrazu, celá obrazovka, V-Sync).
-- **Jazyky:** slovenčina, čeština, angličtina, nemčina.
-- **Hudba** – 10 pokojných chill skladieb, v decembri pomedzi ne aj vianočná hudba (čím bližšie k Vianociam, tým častejšie).
-- **Zvuky** – vlny, dážď, vietor, motor, drony, ľad.
-- **Na mobile** dotykové ovládanie – joystick, tlačidlá, mapa dvoma prstami.
+- **Hra s priateľmi** – až 3 hráči na jednom ostrove (menu „Hra s priateľmi“ alebo pauza → „Otvoriť hru pre priateľov“).
+- **Mapa 10 × 10 km** s viacerými ostrovmi – ostrov kúpiš za 150 000 €, nájom 8 000 € za ostrov každých 7 herných dní.
+- **Nástroje na zber vody**, **štvorkolka** s nádržou, **vodný skúter**, **pomocné drony**.
+- **Nádrže** do 80 m od seba sa samy prepoja hadicou, presun nádrže (G).
+- **Zákazky** – až 3 na každý ostrov.
+- **Kurací ostrov** – kuriatka, sliepky, vajcia, automatika farmy.
+- **Smetisko** – loď s odpadom, spaľovňa, robotické ruky a pásy.
+- **Stavba (B)** – otáčacie koleso; pásy a potrubie sa ťahajú myšou od bodu k bodu.
+- **Počasie a obdobia** – búrka, sucho, hmla, jar / leto / jeseň / zima (ľad na mlákach rozbiješ sekerou), deň a noc, stan na spánok.
+- **Tajný ostrov** s 12 automatmi a hrami.
+- **Úspechy (U)** v stupňoch bronz až legenda, ranný súhrn o 6:00.
+- **Hudba a rádiá**, nastavenia s kartami Hra / Ovládanie / Obraz / Zvuk a zmenou klávesov.
+- **Jazyky:** angličtina, čeština, nemčina.
 
-
-## Ostrovy
-
-| Ostrov | Čo sa robí | Odomknutie |
-|---|---|---|
-| **Ostrov vody** (štartovací) | zbieranie vody z mlák, nádrže, silo, predaj loďou | od začiatku |
-| **Kurací ostrov** (na juh, most) | kuriatka a sliepky (najviac 500), vajcia na palete, loď farmára, automatika farmy | prenájom u farmára |
-| **Smetisko** (na sever, most) | odpad z lode, spaľovňa, robotické ruky a pásy | prenájom u správcu smetiska |
-
-### Kurací ostrov
-- Druhý ostrov južne od štartovacieho, spojený drevným mostom. Prejsť sa dá hneď, farma sa odomkne u **farmára** pri móle.
-- **Kuriatka** (po 10, 50 alebo 100 ks) – vo výbehu postupne rastú a za herný deň (24 minút) z nich sú sliepky. Vajcia znášajú až dospelé sliepky. Sliepky sa dajú kúpiť aj hneď dospelé (spolu najviac 500).
-- Vajcia idú na paletu do prepraviek (malá → stredná → veľká), chladiace boxy pridajú miesto.
-- Sliepka znesie 3 vajcia za herný deň. Vajcia predáš loďou farmára, cena vajec sa mení na trhu.
-- **Automatika farmy** (stavba B, kláves 6 opakovane):
-  - **Kŕmidlo** pri výbehu – s prúdom kŕmi sliepky, znesú o 25 % viac vajec (krmivo niečo stojí).
-  - **Napájačka** pri výbehu – voda ide potrubím zo sila, ďalších +25 % vajec. Pomáhajú najviac 2 kŕmidlá a 2 napájačky.
-  - **Liaheň** pri kuríne – s prúdom berie vajcia z palety a liahne z nich kuriatka.
-  - **Expedícia** pri palete – sama pošle vajcia loďou, keď je dobrá cena alebo je paleta skoro plná.
-
-### Smetisko
-- Tretí ostrov severne od štartovacieho, spojený drevným mostom. Prejsť sa dá hneď, spaľovňa sa odomkne u **správcu smetiska** pri móle.
-- Každé **2 minúty** pripláva **loď s odpadom** a vyloží vrecia na **kopu pri móle**.
-- **Zákazky na Smetisku:** po prijatí zákazník hneď privezie ďalšie vrecia (napr. +120) – spáľ ich do termínu a dostaneš odmenu.
-- **E pri kope** = vezmeš vrecia, **E pri spaľovni** v strede ostrova = hodíš ich do pece. Za každé spálené vrece dostaneš peniaze.
-- **Väčšie nosenie** u správcu: postupne až **5 vriec naraz**.
-- **Robotické ruky a pásy** si postavíš sám v stavbe (B) – ruka berie vrecia z kopy, pás ich vezie do spaľovne a peniaze idú samy.
-- **Rýchlejšie podávanie vriec** u správcu: ruka aj pás až 6× rýchlejšie.
-- **Väčšia loď s odpadom** u správcu: 10 stupňov, od 20 vriec až po **200 vriec (10× viac odpadu)** na jednu loď.
-
-## Stavba – vlastná továreň (len PC, kláves B)
-- Priehľadný náhľad: modrý = dá sa postaviť, červený = nedá. Ľavé tlačidlo položí, pravé zruší, koliesko otáča.
-- **1 Pás** – naťahuješ ho od bodu k bodu, sám sa prichytí na koniec iného pásu, na spaľovňu aj zásobník. Kolieskom meníš výšku (0–10 m): zdvíhač do kopca alebo most ponad vodu medzi ostrovmi. Viac pásov za koncom = vrecia idú striedavo.
-- **2 Robotická ruka** – berie vrecia z kopy, zo zásobníka alebo z konca pásu a kladie ich na pás, do zásobníka alebo do spaľovne.
-- **3 Zásobník** na vrecia – koniec pásu ho plní, ruka z neho berie, hráč E = vziať / vložiť.
-- **4 Generátor** a **5 Solárny panel** – ruky, pásy a ďalšie stroje idú len s prúdom. Generátor spaľuje palivo, solár ide len cez deň a nie v búrke ani v hmle.
-- **6 Farma** (opakovane): box na vajcia → kŕmidlo → napájačka → liaheň → expedícia.
-- **7 Vylepšiť / opraviť** – pásy Mk1 → Mk2 → Mk3 (rýchlejšie). Búrka občas pás poškodí, oprava týmto nástrojom.
-- **8 Kopírovať** – vezme celú linku okolo kliknutia a postaví jej kópiu inde.
-- **9 Rozobrať** – vráti polovicu ceny. **Ctrl+Z** vráti poslednú stavbu s plnou cenou, **Shift** = pás rovno.
-- **0 Voda** (opakovane): **morská pumpa** na brehu (s prúdom čerpá z mora) → **potrubie** (naťahuješ ako pás, prichytí sa na pumpu, silo, napájačku aj veľké silo pri móle) → **vlastné silo**. Voda zo síl ide loďou ako z nádrží.
-- Stavby vidno na mape (M), štatistiky na klávese I. V hre s priateľmi stavia hostiteľ.
-
-## Rádiá
-- **Nastavenia → Hudba / rádio**: namiesto hudby v hre môžeš počúvať slovenské a české rádiá (PC aj mobil).
-
-## Ranný súhrn o 6:00
-- Každý herný deň o 6:00 (čas v hre) vyskočí tabuľka so zárobkom za predchádzajúci herný deň, nájmom za prenajaté ostrovy a čistým zárobkom.
-
-## Denný súhrn
-- **Mapa (M) → Denný súhrn**: koľko si zarobil **dnes od 00:00 do 23:59** (podľa hodín v počítači / mobile) a v posledných dňoch, plus súčet za 7 dní.
-- Každý deň je rozpísaný podľa zdroja: voda, vajcia, odpad (spaľovňa), odmeny za úspechy, TikTok Live.
-- O polnoci príde správa, koľko si za uplynulý deň zarobil.
-
-## Zákazky – každý ostrov zvlášť
-- **Mapa (M) → Zákazky**: pre každý otvorený ostrov (Ostrov vody, Kurací ostrov, Smetisko) sú 3 ponuky – Prijať / Odmietnuť.
-- Na každom ostrove môžeš mať rozbehnutú **1, 2 alebo všetky 3 zákazky naraz**. Ostrovy sa navzájom neblokujú.
-- Dodaný tovar (voda loďou, vajcia loďou farmára, spálené vrecia) sa počíta do zákaziek ostrova od najstaršej; pri splnení je odmena.
-
-## Úspechy – každý ostrov zvlášť
-- Okno úspechov (U alebo pauza → Úspechy) má karty **Ostrov vody / Kurací ostrov / Smetisko / Spoločné**, na každej počet splnených.
-
-## Ovládanie (PC / mobil)
+## Ovládanie
 | Kláves | Čo spraví |
 |---|---|
 | WASD | chôdza / jazda |
 | myš | rozhliadanie |
 | Shift | šprint |
-| medzerník | skok / brzda vo vozidle a na skútri |
+| Ctrl | kľaknutie |
+| medzerník | skok / brzda |
 | ľavé tlačidlo (držať) | naberať vodu z mláky |
-| E | obchodník / farmár / správca smetiska, vyliať vodu do nádrže, vziať vrece z kopy, hodiť vrece do spaľovne, zásobník |
-| G | presunúť nádrž (na mobile tlačidlo Presunúť nádrž) |
-| F | nastúpiť / vystúpiť zo štvorkolky alebo vodného skútra |
-| B | stavba (len PC): 1–9 a 0 = nástroje, Ctrl+Z späť, Shift rovno |
-| I | štatistiky |
-| M | mapa (Zákazky, Denný súhrn) |
+| E | obchodník, nádrž, pec, kapibara (podržať = menu mazlíčka) |
+| G | presunúť nádrž |
+| F | nastúpiť / vystúpiť z vozidla |
+| B | stavba |
+| M | mapa |
+| J | diár cien |
 | U | úspechy |
-| Esc | pauza (uložiť, nastavenia, hlavné menu, koniec) |
-
-Na PC si klávesy aj tlačidlá myši môžeš zmeniť v **Nastavenia → Ovládanie – zmeniť klávesy…** (tlačidlo Predvolené ovládanie vráti pôvodné).
+| H | preskočiť návod |
+| Esc | pauza |
 
 Autori modelov, textúr a hudby (CC BY / CC0) sú uvedení v hre v menu **Titulky**.
