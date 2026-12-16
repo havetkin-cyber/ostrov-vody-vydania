@@ -14,6 +14,15 @@ Nainštalovaná hra si sama skontroluje novú verziu a stiahne ju na pozadí. Po
 
 ## Novinky
 
+### Papiereň a investície (3.0.12)
+
+- **Nový 5. ostrov Papiereň** – tehlová hala plná pokrčených papierov, spojená mostom s Prístavom. V hale máš v ruke **vysávač** a vysávaš papiere (každý za 0,01 €).
+- **120 000 000 papierov** v hale, 5 úrovní, za každú dokončenú úroveň odmena. Keď je hala čistá, znova sa naplní.
+- **Trofeje v papieroch** – keď sa niečo zablysne, vysaj to. **50 druhov trofejí** (poháre, medaily, hviezdy, gule, kotvy… v bronze, striebre, zlate, platine a rubíne) a jedna **špeciálna trofej Ostrov vody** v tvare kvapky z loga (250 000 €).
+- **Vitrína s trofejami** pri bráne haly – 5 políc po 10 trofejí a podstavec pre špeciálnu trofej.
+- **Investície u obchodníka** – nová karta, kde môžeš kúpiť alebo predať akcie 10 vymyslených firiem (napr. Nozama s logom ZtoA). Cena sa hýbe každých pár sekúnd, vidíš graf, tohtoročný výnos aj výnosy za minulé roky.
+- **22 nových úspechov** – nové karty **Papiereň** a **Investície** v okne úspechov (U).
+
 ### Krajšia grafika (3.0.10)
 
 - 3D tráva okolo hráča – stebla sa vlnia vo vetre, farba podľa ročného obdobia, v zime zmizne pod snehom.
@@ -49,6 +58,8 @@ Nainštalovaná hra si sama skontroluje novú verziu a stiahne ju na pozadí. Po
 - **Zákazky** – až 3 na každý ostrov.
 - **Kurací ostrov** – kuriatka, sliepky, vajcia, automatika farmy.
 - **Smetisko** – loď s odpadom, spaľovňa, robotické ruky a pásy.
+- **Papiereň** – hala so 120 miliónmi papierov, vysávač, 50 trofejí + špeciálna, vitrína.
+- **Investície** – akcie 10 firiem u obchodníka, grafy a ročné výnosy.
 - **Stavba (B)** – otáčacie koleso; pásy a potrubie sa ťahajú myšou od bodu k bodu.
 - **Počasie a obdobia** – búrka, sucho, hmla, jar / leto / jeseň / zima (ľad na mlákach rozbiješ sekerou), deň a noc, stan na spánok.
 - **Tajný ostrov** s 12 automatmi a hrami.
@@ -64,8 +75,8 @@ Nainštalovaná hra si sama skontroluje novú verziu a stiahne ju na pozadí. Po
 | Shift | šprint |
 | Ctrl | kľaknutie |
 | medzerník | skok / brzda |
-| ľavé tlačidlo (držať) | naberať vodu z mláky |
-| E | obchodník, nádrž, pec, kapibara (podržať = menu mazlíčka) |
+| ľavé tlačidlo (držať) | naberať vodu z mláky / vysávať papiere v Papierni |
+| E | obchodník (aj investície), nádrž, pec, kapibara (podržať = menu mazlíčka) |
 | G | presunúť nádrž |
 | F | nastúpiť / vystúpiť z vozidla |
 | B | stavba |
