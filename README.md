@@ -14,6 +14,26 @@ Nainštalovaná hra si sama skontroluje novú verziu a stiahne ju na pozadí. Po
 
 ## Novinky
 
+### Hra pre každého (3.4.0)
+
+Myslíme aj na hráčov, ktorým zdravotné ťažkosti bránia hrať bežné hry. Pri prvom spustení sa ukáže okno **Hra pre každého** s prehľadom možností a upozornením na fotosenzitívnu epilepsiu.
+
+**Nová karta Nastavenia → Špeciálne:**
+- **Bezpečnosť** – vypnutie blikajúcich svetiel.
+- **Zrak** – veľkosť rozhrania 100 – 150 %, vysoký kontrast, **písmo pre dyslektikov** (OpenDyslexic) alebo **ľahko čitateľné písmo** (Atkinson Hyperlegible), **predčítanie** správ, návodu a úspechov hlasom Windows, bodka v strede obrazovky.
+- **Sluch** – **titulky zvukov** (dážď, búrka, hrom, predaj, úspech, ľad…), stlmenie hlasných zvukov, rýchly prechod na mono zvuk vo Windows.
+- **Ovládanie** – naberanie vody jedným klikom (netreba držať tlačidlo), pomoc s mierením, **automatická chôdza** na koliesku myši (hra jednou rukou), obmedzenie pohybu obrazu pri nevoľnosti, **podpora herného ovládača**.
+- **Hra a pohoda** – pomalší herný čas (50 – 100 %), zákazky bez časového limitu, **pokojný režim** bez búrok a udalostí firiem, rada „Čo teraz?“ po návode.
+- **Farby a filtre** – režim pre farboslepých (protanopia, deuteranopia, tritanopia) so silou korekcie, filtre **čiernobiely**, **starý televízor** a **sépia**.
+- **Výkon** – úroveň detailov (LOD): vypnuté / normálne / úsporné.
+
+**Profesionálne grafické nastavenia (Nastavenia → Obraz):**
+- Displej – režim okna, rozlíšenie, obmedzenie FPS, VSync, jas.
+- Kvalita – predvoľby od Nízkej po Kinematografickú, tlačidlo **Zistiť podľa PC**.
+- Vyhladzovanie hrán (TSR, TAA, FXAA, vypnuté), rozlíšenie 3D 50 – 100 %, ostrosť.
+- Podrobné nastavenia – dohľad, tiene, globálne osvetlenie, odrazy, efekty, textúry, vegetácia, post-process a ďalšie.
+- Rozmazanie pohybu, žiara (bloom), tlačidlo Predvolený obraz.
+
 ### Papiereň a investície (3.0.12)
 
 - **Nový 5. ostrov Papiereň** – tehlová hala plná pokrčených papierov, spojená mostom s Prístavom. V hale máš v ruke **vysávač** a vysávaš papiere (každý za 0,01 €).
@@ -64,7 +84,8 @@ Nainštalovaná hra si sama skontroluje novú verziu a stiahne ju na pozadí. Po
 - **Počasie a obdobia** – búrka, sucho, hmla, jar / leto / jeseň / zima (ľad na mlákach rozbiješ sekerou), deň a noc, stan na spánok.
 - **Tajný ostrov** s 12 automatmi a hrami.
 - **Úspechy (U)** v stupňoch bronz až legenda, ranný súhrn o 6:00.
-- **Hudba a rádiá**, nastavenia s kartami Hra / Ovládanie / Obraz / Zvuk a zmenou klávesov.
+- **Hudba a rádiá**, nastavenia s kartami Hra / Ovládanie / Obraz / Zvuk / Špeciálne a zmenou klávesov.
+- **Prístupnosť** – písmo pre dyslektikov, predčítanie, titulky zvukov, režim pre farboslepých, hra jednou rukou alebo herným ovládačom, pokojný režim.
 - **Jazyky:** angličtina, čeština, nemčina.
 
 ## Ovládanie
@@ -85,5 +106,8 @@ Nainštalovaná hra si sama skontroluje novú verziu a stiahne ju na pozadí. Po
 | U | úspechy |
 | H | preskočiť návod |
 | Esc | pauza |
+| koliesko myši (stlačiť) | automatická chôdza (ak je zapnutá v Špeciálne) |
 
-Autori modelov, textúr a hudby (CC BY / CC0) sú uvedení v hre v menu **Titulky**.
+**Herný ovládač:** ľavá páčka = chôdza, pravá páčka = rozhliadanie, RT = naberať, A = skok, X = použiť, B = kľaknúť, Y = stavba, LB = vozidlo, Start = pauza, Back = mapa, šípky = políčka a diár.
+
+Autori modelov, textúr a hudby (CC BY / CC0) sú uvedení v hre v menu **Titulky**. Písma OpenDyslexic a Atkinson Hyperlegible sú pod licenciou SIL Open Font License.
