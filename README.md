@@ -14,6 +14,11 @@ Nainštalovaná hra si sama skontroluje novú verziu a stiahne ju na pozadí. Po
 
 ## Novinky
 
+### Oprava myši (3.4.3)
+
+- **Myš znova funguje hneď po spustení.** V úvodnom okne „Hra pre každého“ sa nedalo kliknúť na Pokračovať ani na Nastavenia prístupnosti a hra sa ďalej nepohla. Teraz sa v ňom zobrazí kurzor a tlačidlá reagujú.
+- Týkalo sa to hlavne prvého spustenia, keď sa toto okno ukazuje. Ak si sa v ňom zasekol, stačí aktualizovať – hra sa aktualizuje sama.
+
 ### Väčšie more (3.4.2)
 
 - **More je 4× väčšie** – namiesto 10 × 10 km má teraz **20 × 20 km (400 km²)**. Loďou, skútrom aj plávaním sa dá dostať až 10 km od Prístavu na každú stranu.
