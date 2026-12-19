@@ -14,6 +14,12 @@ Nainštalovaná hra si sama skontroluje novú verziu a stiahne ju na pozadí. Po
 
 ## Novinky
 
+### Väčšie more (3.4.2)
+
+- **More je 4× väčšie** – namiesto 10 × 10 km má teraz **20 × 20 km (400 km²)**. Loďou, skútrom aj plávaním sa dá dostať až 10 km od Prístavu na každú stranu.
+- Ďaleké vody sú zakaždým trochu iné – oplatí sa vyplávať a preskúmať ich pri každej novej hre.
+- Hry uložené v starších verziách sa načítajú bez zmeny.
+
 ### Hra pre každého (3.4.0)
 
 Myslíme aj na hráčov, ktorým zdravotné ťažkosti bránia hrať bežné hry. Pri prvom spustení sa ukáže okno **Hra pre každého** s prehľadom možností a upozornením na fotosenzitívnu epilepsiu.
@@ -72,7 +78,7 @@ Myslíme aj na hráčov, ktorým zdravotné ťažkosti bránia hrať bežné hry
 
 ## Čo je v hre
 - **Hra s priateľmi** – až 3 hráči na jednom ostrove (menu „Hra s priateľmi“ alebo pauza → „Otvoriť hru pre priateľov“).
-- **Mapa 10 × 10 km** s viacerými ostrovmi – ostrov kúpiš za 150 000 €, nájom 8 000 € za ostrov každých 7 herných dní.
+- **Mapa 20 × 20 km** s viacerými ostrovmi – ostrov kúpiš za 150 000 €, nájom 8 000 € za ostrov každých 7 herných dní.
 - **Nástroje na zber vody**, **štvorkolka** s nádržou, **vodný skúter**, **pomocné drony**.
 - **Nádrže** do 80 m od seba sa samy prepoja hadicou, presun nádrže (G).
 - **Zákazky** – až 3 na každý ostrov.
