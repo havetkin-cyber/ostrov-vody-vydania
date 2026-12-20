@@ -14,6 +14,22 @@ Nainštalovaná hra si sama skontroluje novú verziu a stiahne ju na pozadí. Po
 
 ## Novinky
 
+### 👀 Predochutnávka: pripravovaná verzia 3.5.0
+
+**▶ [Pozri si video noviniek na TikToku](https://vm.tiktok.com/ZN8VFGXXF/)**
+
+Verzia 3.5.0 sa ešte pripravuje, v hre zatiaľ nie je. Na čo sa môžeš tešiť:
+
+- **Úplne nové, detailné 3D modely** strojov, budov, lodí, vozidiel a nástrojov.
+- **Ohybný pás a ohybné potrubie** – povedieš ich do zákruty aj do výšky, tvar určíš ty.
+- **Spojka a rozdeľovač potrubia** – 3 čerpadlá do jedného sila alebo 1 čerpadlo do 3 síl.
+- **Živé stroje** – robotická ruka prekladá vrecia, pasca sa zavrie, keď chytí kapibaru, Kvantový zberač pri naberaní ožije.
+- **Nádrže, v ktorých vidno vodu pribúdať** – začínajú prázdne a hladina stúpa.
+- **Nové lode** – loď na odpad so žeriavom a nákladná loď na vodu so štyrmi nádržami.
+- **Pripravujeme aj** filtračný systém vody, vodný skúter, štvorkolku, továreň, sklad a ďalšie.
+
+Vo videu sú hotové modely aj návrhy tých, na ktorých ešte pracujeme. Výsledok sa môže zmeniť.
+
 ### Oprava myši (3.4.3)
 
 - **Myš znova funguje hneď po spustení.** V úvodnom okne „Hra pre každého“ sa nedalo kliknúť na Pokračovať ani na Nastavenia prístupnosti a hra sa ďalej nepohla. Teraz sa v ňom zobrazí kurzor a tlačidlá reagujú.
