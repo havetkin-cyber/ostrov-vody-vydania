@@ -14,21 +14,22 @@ Nainštalovaná hra si sama skontroluje novú verziu a stiahne ju na pozadí. Po
 
 ## Novinky
 
-### 👀 Predochutnávka: pripravovaná verzia 3.5.0
+### Elektrina cez káble (3.7.0)
 
-**▶ [Pozri si video noviniek na TikToku](https://vm.tiktok.com/ZN8VFGXXF/)**
+**Elektrina po novom**
+- Prúd ide iba cez kábel. Ťahá sa zo zásuvky do zásuvky rovnako ako potrubie a kolieskom sa dá ohnúť.
+- Elektrický zlučovač (6 generátorov do 1 výstupu) a elektrický rozdeľovač (1 prívod do 6 strojov). Displej ukazuje, koľko kW ide dnu a von.
+- Veľký generátor 240 kW so štyrmi zásuvkami, všade okrem hlavného ostrova.
+- Preťažená sieť spomalí stroje. V starších uložených hrách sa stroje zapoja samy a zadarmo.
 
-Verzia 3.5.0 sa ešte pripravuje, v hre zatiaľ nie je. Na čo sa môžeš tešiť:
+**Potrubie a pásy**
+- Potrubie sa samo chytí na príruby čerpadla, sila a spojok, čerpadlo sa otočí za rúrou.
+- Pás sa napojí priamo na pás pece. Pribudol rozdeľovač a zlučovač pásov.
+- Morské čerpadlo sa dá postaviť len v mori.
 
-- **Úplne nové, detailné 3D modely** strojov, budov, lodí, vozidiel a nástrojov.
-- **Ohybný pás a ohybné potrubie** – povedieš ich do zákruty aj do výšky, tvar určíš ty.
-- **Spojka a rozdeľovač potrubia** – 3 čerpadlá do jedného sila alebo 1 čerpadlo do 3 síl.
-- **Živé stroje** – robotická ruka prekladá vrecia, pasca sa zavrie, keď chytí kapibaru, Kvantový zberač pri naberaní ožije.
-- **Nádrže, v ktorých vidno vodu pribúdať** – začínajú prázdne a hladina stúpa.
-- **Nové lode** – loď na odpad so žeriavom a nákladná loď na vodu so štyrmi nádržami.
-- **Pripravujeme aj** filtračný systém vody, vodný skúter, štvorkolku, továreň, sklad a ďalšie.
-
-Vo videu sú hotové modely aj návrhy tých, na ktorých ešte pracujeme. Výsledok sa môže zmeniť.
+**Ďalšie**
+- Efekty práce na strojoch, nástrojoch a zbraniach.
+- Viac delfínov a kosatiek, nový zásobník na vrecia, paleta a vitrína na trofeje.
 
 ### Oprava myši (3.4.3)
 
